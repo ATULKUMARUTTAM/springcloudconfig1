@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: configdemo
+  profiles:
+    active: prod
+
+
+  config:
+#    import: configserver:http://localhost:8888
+    import: optional:configserver:http://localhost:8888
+    # import: optional:configserver:http://user:password@localhost:8888
+    # import: optional:configserver:http://localhost:8888/${spring.application.name}-${spring.profiles.active}.yml
+    # import: optional:configserver:http://localhost:8888/${spring.application.name}.yml
+    # import: optional:configserver:http://localhost:8888/common.yml
+
+build:
+  id: ${ID}
+  version: ${VERSION}
+  name: ${NAME}
+

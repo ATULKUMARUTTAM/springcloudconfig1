@@ -1,0 +1,5 @@
+# Created at 2025-09-24T11:45:46.681
+Boot Manifest-JAR contains absolute paths in classpath 'D:\LPU\CSF302 Microservices\CSF302\configdemo\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+
