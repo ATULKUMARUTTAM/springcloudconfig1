@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: configdemo      # must match your Git config file prefix (configdemo.yml)
+  profiles:
+    active: prod          # loads configdemo-prod.yml from Git
+  config:
+    import: optional:configserver:http://localhost:8888
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh, env, configprops
